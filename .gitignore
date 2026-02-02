@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+.envrc
+.idea/
+.vscode/
+*.swp
+.DS_Store
+*.log
+*.cast
+dist/

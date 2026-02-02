@@ -1,0 +1,32 @@
+[tool.poetry]
+name = "Perfilova_Project1"
+version = "0.1.0"
+description = ""
+authors = ["Perfilova Sofya <sperfilova17@gmail.com>"]
+readme = "README.md"
+packages = [
+    { include = "labyrinth_game" },
+]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<4.0"
+
+[tool.poetry.scripts]
+project = "labyrinth_game.main:main"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+exclude = ["venv", ".venv", "dist", "__pycache__"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = []
+[dependency-groups]
+dev = [
+    "ruff (>=0.13.2,<0.14.0)"
+]
